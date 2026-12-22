@@ -15,3 +15,7 @@ Based in Tangier, Morocco. Working worldwide.
 
 ## Projects
 - [Video Caption Tool](https://github.com/adnaneamrani800-netizen/Video-caption-tool) — auto-caption videos with Whisper + ffmpeg
+
+## Resources I use
+- [AI Release Tracker](https://aireleasetracker.com/) — track new AI model releases
+- [Prompt Motion](https://prompt-motion.com/) — AI motion graphics prompts library

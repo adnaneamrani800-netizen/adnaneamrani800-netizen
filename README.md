@@ -23,6 +23,7 @@ Based in Tangier, Morocco. Working worldwide.
 ## Video / Motion / 3D Studio
 - [Superpowers](https://github.com/obra/superpowers) · [Impeccable](https://github.com/pbakaus/impeccable) · [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 - [HyperFrames](https://github.com/heygen-com/hyperframes) · [Remotion](https://github.com/remotion-dev/remotion) · [Remotion Skills](https://github.com/remotion-dev/skills) · [video-use](https://github.com/browser-use/video-use) · [cinetic](https://github.com/Leonxlnx/cinetic) · [huashu-motion](https://github.com/alchaincyf/huashu-motion)
+- [rea-video](https://github.com/JuneYaooo/rea-video) — reverse-engineer any video shot by shot and plan how to remake it
 - [Three.js](https://github.com/mrdoob/three.js) · [React Three Fiber](https://github.com/pmndrs/react-three-fiber) · [Blender MCP](https://github.com/ahujasid/mcp-for-blender)
 - [GSAP](https://github.com/greensock/GSAP) · [Motion Canvas](https://github.com/motion-canvas/motion-canvas) · [Lottie](https://github.com/airbnb/lottie-web) · [EffectCraft](https://github.com/storytold/effectcraft) · [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill)
 - [FFmpeg](https://github.com/FFmpeg/FFmpeg)
